@@ -1,0 +1,5 @@
+person_id_a,person_id_b,relationship_type,emic_term,etic_category,context_note
+P001,P002,sibling,synthetic_term_1,siblinghood,shared household and upbringing
+P001,P003,remittance_sender,synthetic_term_2,translocal_kin,relative living elsewhere provides support
+P002,P004,ritual_sponsor,synthetic_term_3,ritual_kinship,relationship created through ceremony
+P005,P001,caregiver,synthetic_term_4,care_relatedness,care relation formed through daily support

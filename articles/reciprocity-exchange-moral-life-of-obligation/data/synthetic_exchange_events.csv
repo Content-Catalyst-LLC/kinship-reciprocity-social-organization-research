@@ -1,0 +1,6 @@
+event_id,giver,receiver,exchange_type,reciprocity_category,context_note
+EX001,P001,P002,childcare,generalized_reciprocity,elder sibling provides routine childcare
+EX002,P003,P001,remittance,generalized_reciprocity,migrant relative sends household support
+EX003,P002,P004,festival_gift,balanced_reciprocity,seasonal gift expected to be returned later
+EX004,P004,P003,loan,balanced_reciprocity,small household loan with moral expectation of return
+EX005,P005,P002,market_bargain,negative_reciprocity,attempt to maximize advantage outside close kin network
